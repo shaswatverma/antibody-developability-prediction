@@ -159,11 +159,7 @@ predict.print_result(result)
 
 ---
 
-## CV Bullet Points
 
-> *Built a machine learning pipeline predicting antibody developability from heavy/light chain sequences using 18 biophysical descriptors (Biopython) computed on real experimental data from Jain et al. (2017), the field's standard 137-antibody clinical-stage reference dataset.*
-
-> *Constructed a composite developability label transparently from 12 real biophysical assays (aggregation, polyreactivity, expression, thermostability) using a z-score-based methodology consistent with published guideline thresholds (TAP); benchmarked logistic regression against random forest classifiers and validated feature importance rankings against published biophysical findings on the same dataset.*
 
 ---
 
