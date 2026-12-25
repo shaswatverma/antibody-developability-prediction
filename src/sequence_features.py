@@ -11,6 +11,7 @@ originate from either chain individually or from their combination.
 """
 
 import re
+
 import pandas as pd
 from Bio.SeqUtils.ProtParam import ProteinAnalysis
 

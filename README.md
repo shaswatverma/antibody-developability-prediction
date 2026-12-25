@@ -118,8 +118,8 @@ antibody-developability/
 ## Setup & Run
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/antibody-developability.git
-cd antibody-developability
+git clone https://github.com/shaswatverma/antibody-developability-prediction.git
+cd antibody-developability-prediction
 
 pip install biopython pandas scikit-learn matplotlib joblib
 
@@ -159,12 +159,12 @@ predict.print_result(result)
 
 ---
 
-
-
----
-
 ## Technologies
 
 `biopython` · `pandas` · `numpy` · `scikit-learn` · `matplotlib`
 
 Dataset: **Jain et al. 2017** (via **Graylab/FLAb**) · 137 clinical-stage therapeutic antibodies · 12 biophysical assays
+
+## License
+
+MIT. Applies to the code; datasets keep their original terms.

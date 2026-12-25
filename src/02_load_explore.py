@@ -30,8 +30,8 @@ METHOD:
 """
 
 import os
+
 import pandas as pd
-import numpy as np
 
 DATA = "data"
 
@@ -99,11 +99,11 @@ print("Merged Developability Dataset")
 print("=" * 60)
 print(merged[["antibody_id", "HIC", "ACSINS", "HEK", "Tm", "composite_risk_score", "Y"]].head(5).to_string())
 
-print(f"\nLabel distribution:")
+print("\nLabel distribution:")
 print(merged["Y"].value_counts().rename({1: "Developable", 0: "Flagged/risk"}).to_string())
 print(f"Developable rate: {merged['Y'].mean():.1%}")
 
-print(f"\nSequence length check:")
+print("\nSequence length check:")
 print(f"  Heavy chain length: {merged['heavy'].str.len().min()}-{merged['heavy'].str.len().max()} aa "
       f"(mean {merged['heavy'].str.len().mean():.0f})")
 print(f"  Light chain length: {merged['light'].str.len().min()}-{merged['light'].str.len().max()} aa "

@@ -11,7 +11,7 @@ sequences (Fv), sourced from IMGT/INN records.
 """
 
 import sys
-import os
+
 import joblib
 import pandas as pd
 

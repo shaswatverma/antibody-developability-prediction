@@ -16,23 +16,24 @@ makes biological sense — that's the real signal of a working model here,
 and the more defensible thing to discuss in an interview.
 """
 
-import sys
 import os
+import sys
+
 sys.path.append("src")
+import matplotlib
+import pandas as pd
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import classification_report, roc_auc_score
+from sklearn.model_selection import StratifiedKFold, cross_val_score, train_test_split
+from sklearn.preprocessing import StandardScaler
+
 from sequence_features import featurize_dataframe
 
-import pandas as pd
-import numpy as np
-from sklearn.model_selection import train_test_split, StratifiedKFold, cross_val_score
-from sklearn.linear_model import LogisticRegression
-from sklearn.ensemble import RandomForestClassifier
-from sklearn.preprocessing import StandardScaler
-from sklearn.metrics import roc_auc_score, classification_report
-import matplotlib
 matplotlib.use("Agg")
-import matplotlib.pyplot as plt
-import matplotlib.patches as mpatches
 import joblib
+import matplotlib.patches as mpatches
+import matplotlib.pyplot as plt
 
 DATA = "data"
 OUT = "outputs"
